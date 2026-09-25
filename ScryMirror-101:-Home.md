@@ -6,7 +6,19 @@ Scrying is an ancient practice of divination and fortune telling: crystal balls 
 
 ## The Fundamental Parts
 
-**The Website** - *Players play here.* 
+### The Website
+*Players play here.* Currently online at https://glooplab.live/ , you'll direct your audience here to interact with the stream. Commands you send to the API affect this webpage; causing questions and info boxes and junk like that to appear.
+
+### The API
+*A JSON endpoint on the ScryMirror server. The Players and The Game Runner interact with this.* When players answer a question, it's sent to the API. When the Game Runner (more info on the next line but hint hint, that's you), collect answers or start questions or do anything, you do it through the API.
+
+### The Game Runner
+*This is something, anything, that can talk to the API and run the show.* This is the thing that YOU build! Go get 'em, Tiger! The ScryMirror website and API are "dumb." They don't know the "rules" to your big game idea, and they never really will. That's good: keeps the platform flexible. This means the "Game Runner" is what's in control of the whole situation, the server and game clients follow along. This is located at http://glooplab.live/api/ .
+
+The Game Runner can be anything that can talk to a JSON API: Godot, Unity, node.js, fancy Excel script, yelling ones and zeroes up a phone line. 
+
+### The Godot Plugin
+**To make things easier, there's a Godot plugin. This plugin is not required.** The Godot plugin talks to the API for you, and provides some function to make a starry-eyed dev's life a little easier. Examples on this page will show you *both* the direct API method and the Godot plugin method.
 
 
 ## Stating and Stopping Games
