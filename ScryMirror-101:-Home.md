@@ -40,24 +40,6 @@ Running a game requires an admin key. Whenever The Game Runner gives the server 
 **To make things easier, [there's a Godot plugin.](https://github.com/GloopQueen/scrymirror-godot-plugin/tree/main) This plugin is not required.** The Godot plugin talks to the API for you, and provides some function to make a starry-eyed dev's life a little easier. Examples on this page will show you *both* the direct API method and the Godot plugin method. The plugin is a singleton and you can call it from anywhere, in other words *ScryMirror.whatever_function_here()* can be wherever makes sense for your project.
 
 
-# Stating and Stopping Games
-
-## Starting Games
-**Godot Plugin**
-```gdscript
-ScryMirror.start_game(3)
-```
-
-**API**
-```json
-{
-  "creatorName": "yourName",
-  "key": 12345,
-  "command": "startGame",
-  "teamCount" : 1,
-  "joinMode" : "uniqueCodes"
-}
-```
 
 
 
