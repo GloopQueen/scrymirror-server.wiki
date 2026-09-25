@@ -60,7 +60,7 @@ func _my_function(joinCodes:Array):
 
 # Step 3: Give the join codes to your audience, depending on what team you want them to be on.
 
-Audience members navigate to glooplab.live and punch in a join code to join the game. 
+Audience members navigate to http://glooplab.live/ and punch in a join code to join the game. 
 
 ...Except there's more than one. Which do they use? Let's use those examples.
 
@@ -68,6 +68,8 @@ Audience members navigate to glooplab.live and punch in a join code to join the 
 2. **W5PCPB-KM8** - The first in the array, puts the player on Team 1.
 3. **W5PCPB-X8L** - The second in the array, puts the player on Team 2.
 
-## "Okay Cool So What Do I Even Do With The Teams Then"
+***SNAZZY DEV PROTIP***: you can stick the codes in as a URL parameter (http://glooplab.live/?joinCode=W5PCPB ) and it'll auto fill in. Great for easy Discord links and QR codes.
+
+## Okay Cool! ...So What Do I Even Do With The Teams Then?
 
 You can limit Events (questions) and parts of the Scoreboard to certain teams, and include or exclude the General Audience as well. This lets you control who knows what and who chimes in when during your game. We'll get into the details on how to do that later.
