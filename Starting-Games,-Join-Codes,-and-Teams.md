@@ -73,3 +73,20 @@ Audience members navigate to http://glooplab.live/ and punch in a join code to j
 ## Okay Cool! ...So What Do I Even Do With The Teams Then?
 
 You can limit Events (questions) and parts of the Scoreboard to certain teams, and include or exclude the General Audience as well. This lets you control who knows what and who chimes in when during your game. We'll get into the details on how to do that later.
+
+# Stopping a Game 
+
+Stopping a game will end all Events, and archive all data on the server. Players will get kicked out back to the code screen with a notice the game has ended. **Games do not automatically stop**, even if your Game Runner app tries to start a new one, or crashes or resets etc. 
+
+**Godot Plugin** - Run this. Note that there's a *game_stopped()* signal you can connect to, so your project can respond to the game ending.
+```gdscript
+ScryMirror.stop_game()
+```
+**API** - HTTP POST 
+```json
+{
+  "creatorName": "yourName",
+  "key": 12345,
+  "command": "stopGame",
+}
+```
