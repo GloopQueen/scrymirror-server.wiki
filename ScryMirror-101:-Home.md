@@ -17,12 +17,38 @@ Scrying is an ancient practice of divination and fortune telling: crystal balls 
 
 The Game Runner can be anything that can talk to a JSON API: Godot, Unity, node.js, fancy Excel script, yelling ones and zeroes up a phone line. 
 
+### Your Admin Info
+Running a game requires an admin key. Whenever The Game Runner gives the server a command, this info must be included.
+
+***Godot Plugin***. You'll need a file at the project root called adminDeets.json containing your name and number (ask Gloop!) formatted like below. The Plugin will use this to talk to the server.
+```
+{
+  "creatorName": "yourNameHere",
+  "key": 123456789,
+} 
+```
+
+***The API***: Every command you send to the server will need to include your name and key. Here's an example JSON blurp that would make ScryMirror stop your game.
+```
+{
+  "creatorName": "yourNameHere",
+  "key": 123456,
+  "command": "startGame"
+}
+```
+
 ### The Godot Plugin
 **To make things easier, [there's a Godot plugin.](https://github.com/GloopQueen/scrymirror-godot-plugin/tree/main) This plugin is not required.** The Godot plugin talks to the API for you, and provides some function to make a starry-eyed dev's life a little easier. Examples on this page will show you *both* the direct API method and the Godot plugin method.
 
 
 ## Stating and Stopping Games
 
+
+
+
+```
+test test
+```
 
 
 
