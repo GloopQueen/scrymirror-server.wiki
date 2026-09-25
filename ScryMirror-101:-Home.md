@@ -43,7 +43,7 @@ Running a game requires an admin key. Whenever The Game Runner gives the server 
 
 
 
-# Join Codes, The General Audience, and Teams 
+# Part 1: [Join Codes, The General Audience, and Teams](https://github.com/GloopQueen/scrymirror-server/wiki/Starting-Games,-Join-Codes,-and-Teams)
 
 # The Event Loop and Event Types
 
