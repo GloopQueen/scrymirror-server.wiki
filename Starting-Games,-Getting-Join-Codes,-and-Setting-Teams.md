@@ -64,7 +64,7 @@ Audience members navigate to http://glooplab.live/ and punch in a join code to j
 
 ...Except there's more than one. Which do they use? Let's use those examples.
 
-1. **W5PCPB** - Puts the player in the General Audience group.
+1. **W5PCPB** - Puts the player in the General Audience group. This "team" always exists. 
 2. **W5PCPB-KM8** - The first in the array, puts the player on Team 1.
 3. **W5PCPB-X8L** - The second in the array, puts the player on Team 2.
 
