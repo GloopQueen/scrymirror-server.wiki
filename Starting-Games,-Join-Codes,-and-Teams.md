@@ -7,7 +7,7 @@ Here's how you'd start a game with **two** teams. You can set that 2 to a 0 for 
 ```gdscript
 ScryMirror.start_game(2)
 ```
-**API** - HTTP POST 
+**API** - HTTP POST to  https://glooplab.live/api/scryGameData/gameControllerCommand/ 
 ```json
 {
   "creatorName": "yourName",
